@@ -1,0 +1,7 @@
+[
+  {"name":"joint", "depth":3, "seeds":[101,202]},
+  {"name":"g2", "depth":3, "frozen":true, "seeds":[101,202]},
+  {"name":"no_graph", "depth":0, "seeds":[101,202]},
+  {"name":"tiny", "depth":3, "tiny":true, "seeds":[101,202]},
+  {"name":"tiny_kd", "depth":3, "tiny":true, "kd":true, "seeds":[101,202]}
+]

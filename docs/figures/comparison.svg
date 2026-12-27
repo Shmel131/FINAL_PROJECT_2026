@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" font-family="Arial, sans-serif">
+<title>Качество на test и задержка на dev для пяти моделей на V100</title>
+<rect x="0" y="0" width="1000" height="370" rx="16" fill="#F6F9FC"/>
+<text x="28" y="42" font-size="22" font-weight="700" fill="#142E48" text-anchor="start">Модель</text>
+<text x="195" y="42" font-size="22" font-weight="700" fill="#142E48" text-anchor="start">Macro-F1 на test</text>
+<text x="564" y="42" font-size="22" font-weight="700" fill="#142E48" text-anchor="start">Задержка на dev, мс</text>
+<circle cx="844" cy="35" r="7" fill="#00766F"/>
+<text x="858" y="41" font-size="18" font-weight="700" fill="#142E48" text-anchor="start">p50</text>
+<rect x="918" y="28" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="940" y="41" font-size="18" font-weight="700" fill="#142E48" text-anchor="start">p95</text>
+<rect x="12" y="275" width="976" height="48" rx="9" fill="#DDF4EF"/>
+<text x="196" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0,53</text>
+<line x1="196" y1="94" x2="196" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="276" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0,54</text>
+<line x1="276" y1="94" x2="276" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="356" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0,55</text>
+<line x1="356" y1="94" x2="356" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="436" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0,56</text>
+<line x1="436" y1="94" x2="436" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="570" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0</text>
+<line x1="570" y1="94" x2="570" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="667" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">10</text>
+<line x1="667" y1="94" x2="667" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="764" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">20</text>
+<line x1="764" y1="94" x2="764" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="861" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">30</text>
+<line x1="861" y1="94" x2="861" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="958" y="81" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">40</text>
+<line x1="958" y1="94" x2="958" y2="320" stroke="#D4E1EA" stroke-width="1"/>
+<text x="28" y="121" font-size="20" font-weight="400" fill="#142E48" text-anchor="start">RuBERT</text>
+<line x1="196" y1="115" x2="308.75606698809605" y2="115" stroke="#AAC1E9" stroke-width="5"/>
+<circle cx="308.75606698809605" cy="115" r="7.5" fill="#2855B6"/>
+<text x="527" y="121" font-size="19" font-weight="700" fill="#2855B6" text-anchor="end">0,5441</text>
+<line x1="783.494308348163" y1="115" x2="861.5882170409895" y2="115" stroke="#8298AC" stroke-width="3"/>
+<circle cx="783.494308348163" cy="115" r="7" fill="#00766F"/>
+<rect x="854.5882170409895" y="108" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="28" y="167" font-size="20" font-weight="400" fill="#142E48" text-anchor="start">Tiny</text>
+<line x1="196" y1="161" x2="207.61792040986765" y2="161" stroke="#AAC1E9" stroke-width="5"/>
+<circle cx="207.61792040986765" cy="161" r="7.5" fill="#2855B6"/>
+<text x="527" y="167" font-size="19" font-weight="700" fill="#2855B6" text-anchor="end">0,5315</text>
+<line x1="676.4115605549887" y1="161" x2="753.9443640431273" y2="161" stroke="#8298AC" stroke-width="3"/>
+<circle cx="676.4115605549887" cy="161" r="7" fill="#00766F"/>
+<rect x="746.9443640431273" y="154" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="28" y="213" font-size="20" font-weight="400" fill="#142E48" text-anchor="start">Mix</text>
+<line x1="196" y1="207" x2="328.7641948798695" y2="207" stroke="#AAC1E9" stroke-width="5"/>
+<circle cx="328.7641948798695" cy="207" r="7.5" fill="#2855B6"/>
+<text x="527" y="213" font-size="19" font-weight="700" fill="#2855B6" text-anchor="end">0,5466</text>
+<line x1="675.9495792927919" y1="207" x2="752.446842136269" y2="207" stroke="#8298AC" stroke-width="3"/>
+<circle cx="675.9495792927919" cy="207" r="7" fill="#00766F"/>
+<rect x="745.446842136269" y="200" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="28" y="259" font-size="20" font-weight="400" fill="#142E48" text-anchor="start">Gap Mix</text>
+<line x1="196" y1="253" x2="403.72721865976695" y2="253" stroke="#AAC1E9" stroke-width="5"/>
+<circle cx="403.72721865976695" cy="253" r="7.5" fill="#2855B6"/>
+<text x="527" y="259" font-size="19" font-weight="700" fill="#2855B6" text-anchor="end">0,5560</text>
+<line x1="690.4407339042518" y1="253" x2="786.6095480750664" y2="253" stroke="#8298AC" stroke-width="3"/>
+<circle cx="690.4407339042518" cy="253" r="7" fill="#00766F"/>
+<rect x="779.6095480750664" y="246" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="28" y="305" font-size="20" font-weight="700" fill="#142E48" text-anchor="start">Heads Mix</text>
+<line x1="196" y1="299" x2="398.3103017563015" y2="299" stroke="#AAC1E9" stroke-width="5"/>
+<circle cx="398.3103017563015" cy="299" r="7.5" fill="#2855B6"/>
+<text x="527" y="305" font-size="19" font-weight="700" fill="#2855B6" text-anchor="end">0,5553</text>
+<line x1="743.5950312373461" y1="299" x2="953.7480368706747" y2="299" stroke="#8298AC" stroke-width="3"/>
+<circle cx="743.5950312373461" cy="299" r="7" fill="#00766F"/>
+<rect x="946.7480368706747" y="292" width="14" height="14" rx="2" fill="#BD5020"/>
+<text x="28" y="351" font-size="18" font-weight="400" fill="#486178" text-anchor="start">Выбор по CV выделен цветом. Время указано для одного подготовленного документа.</text>
+</svg>

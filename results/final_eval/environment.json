@@ -1,0 +1,5 @@
+{
+  "gpu": "Tesla V100-PCIE-32GB",
+  "torch": "2.7.1+cu118",
+  "python": "3.12.3"
+}

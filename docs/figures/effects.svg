@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" font-family="Arial, sans-serif">
+<title>Парные изменения Macro-F1 на test и 95% интервалы по документам</title>
+<rect x="0" y="0" width="1000" height="360" rx="16" fill="#F6F9FC"/>
+<text x="28" y="40" font-size="23" font-weight="700" fill="#142E48" text-anchor="start">Разница Macro-F1 на test, п. п.</text>
+<text x="968" y="40" font-size="18" font-weight="400" fill="#486178" text-anchor="end">Парный бутстрэп по документам  ·  95%</text>
+<line x1="353.5" y1="86" x2="353.5" y2="305" stroke="#D4E1EA" stroke-width="1"/>
+<text x="353.5" y="75" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">−0,5</text>
+<line x1="420.0" y1="86" x2="420.0" y2="305" stroke="#486178" stroke-width="2"/>
+<text x="420.0" y="75" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">0</text>
+<line x1="553.0" y1="86" x2="553.0" y2="305" stroke="#D4E1EA" stroke-width="1"/>
+<text x="553.0" y="75" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">1</text>
+<line x1="686.0" y1="86" x2="686.0" y2="305" stroke="#D4E1EA" stroke-width="1"/>
+<text x="686.0" y="75" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">2</text>
+<line x1="819.0" y1="86" x2="819.0" y2="305" stroke="#D4E1EA" stroke-width="1"/>
+<text x="819.0" y="75" font-size="17" font-weight="400" fill="#486178" text-anchor="middle">3</text>
+<text x="28" y="113" font-size="19" font-weight="400" fill="#142E48" text-anchor="start">Mix − Tiny</text>
+<line x1="533.0952030603878" y1="107" x2="701.0000309303202" y2="107" stroke="#00766F" stroke-width="3"/>
+<line x1="533.0952030603878" y1="100" x2="533.0952030603878" y2="114" stroke="#00766F" stroke-width="2"/>
+<line x1="701.0000309303202" y1="100" x2="701.0000309303202" y2="114" stroke="#00766F" stroke-width="2"/>
+<circle cx="621.4056813063783" cy="107" r="7" fill="#00766F"/>
+<text x="968" y="113" font-size="19" font-weight="700" fill="#00766F" text-anchor="end">+1,514</text>
+<text x="28" y="157" font-size="19" font-weight="400" fill="#142E48" text-anchor="start">Gap Mix − Mix</text>
+<line x1="501.19642839546424" y1="151" x2="588.8008213352236" y2="151" stroke="#00766F" stroke-width="3"/>
+<line x1="501.19642839546424" y1="144" x2="501.19642839546424" y2="158" stroke="#00766F" stroke-width="2"/>
+<line x1="588.8008213352236" y1="144" x2="588.8008213352236" y2="158" stroke="#00766F" stroke-width="2"/>
+<circle cx="544.6260270340806" cy="151" r="7" fill="#00766F"/>
+<text x="968" y="157" font-size="19" font-weight="700" fill="#00766F" text-anchor="end">+0,937</text>
+<text x="28" y="201" font-size="19" font-weight="700" fill="#142E48" text-anchor="start">Heads Mix − Tiny</text>
+<line x1="645.9274932034914" y1="195" x2="821.8593471269087" y2="195" stroke="#00766F" stroke-width="3"/>
+<line x1="645.9274932034914" y1="188" x2="645.9274932034914" y2="202" stroke="#00766F" stroke-width="2"/>
+<line x1="821.8593471269087" y1="188" x2="821.8593471269087" y2="202" stroke="#00766F" stroke-width="2"/>
+<circle cx="737.0260839884454" cy="195" r="7" fill="#00766F"/>
+<text x="968" y="201" font-size="19" font-weight="700" fill="#00766F" text-anchor="end">+2,384</text>
+<text x="28" y="245" font-size="19" font-weight="400" fill="#142E48" text-anchor="start">Heads Mix − Gap Mix</text>
+<line x1="364.3128515761912" y1="239" x2="454.74446975265494" y2="239" stroke="#486178" stroke-width="3"/>
+<line x1="364.3128515761912" y1="232" x2="364.3128515761912" y2="246" stroke="#486178" stroke-width="2"/>
+<line x1="454.74446975265494" y1="232" x2="454.74446975265494" y2="246" stroke="#486178" stroke-width="2"/>
+<circle cx="410.99437564798654" cy="239" r="7" fill="#486178"/>
+<text x="968" y="245" font-size="19" font-weight="700" fill="#486178" text-anchor="end">−0,068</text>
+<text x="28" y="289" font-size="19" font-weight="400" fill="#142E48" text-anchor="start">Heads Mix − RuBERT</text>
+<line x1="398.5743202308276" y1="283" x2="619.052535938471" y2="283" stroke="#486178" stroke-width="3"/>
+<line x1="398.5743202308276" y1="276" x2="398.5743202308276" y2="290" stroke="#486178" stroke-width="2"/>
+<line x1="619.052535938471" y1="276" x2="619.052535938471" y2="290" stroke="#486178" stroke-width="2"/>
+<circle cx="506.06043069247795" cy="283" r="7" fill="#486178"/>
+<text x="968" y="289" font-size="19" font-weight="700" fill="#486178" text-anchor="end">+0,647</text>
+<text x="28" y="338" font-size="18" font-weight="400" fill="#486178" text-anchor="start">Серые интервалы включают ноль. Каждая пара сравнивается на общих инициализациях.</text>
+</svg>

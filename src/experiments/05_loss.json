@@ -1,0 +1,4 @@
+[
+  {"name":"unweighted", "depth":3, "loss":"unweighted", "seeds":[42]},
+  {"name":"focal", "depth":3, "loss":"focal", "seeds":[42]}
+]

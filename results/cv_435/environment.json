@@ -1,0 +1,6 @@
+{
+  "device": "Tesla V100-PCIE-32GB",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "python": "3.12.3"
+}

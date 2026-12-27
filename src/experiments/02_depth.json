@@ -1,0 +1,5 @@
+[
+  {"name":"depth1", "depth":1, "seeds":[42]},
+  {"name":"depth2", "depth":2, "seeds":[42]},
+  {"name":"depth4", "depth":4, "seeds":[42]}
+]

@@ -1,0 +1,206 @@
+{
+  "primary": "joint_42",
+  "test_revision": "6f3296544cd7b4665bd61c5098d1431a271e6bc2",
+  "entries": {
+    "joint_42": {
+      "config": {
+        "name": "joint",
+        "depth": 3,
+        "seed": 42,
+        "stage": 1
+      },
+      "threshold": -0.75,
+      "dev": 0.561392699514306,
+      "sha256": "77979a80e41bd70975f3d2fb313888523f3142938595d4387f01bbbc1c0d0d80"
+    },
+    "g2_42": {
+      "config": {
+        "name": "g2",
+        "depth": 3,
+        "frozen": true,
+        "seed": 42,
+        "stage": 1
+      },
+      "threshold": 0.25,
+      "dev": 0.5304643655745264,
+      "sha256": "3807c7567049a3d91747a28df4dfa1b6557be160018f7eb9a79803e4ea022913"
+    },
+    "no_graph_42": {
+      "config": {
+        "name": "no_graph",
+        "depth": 0,
+        "seed": 42,
+        "stage": 1
+      },
+      "threshold": -1.0,
+      "dev": 0.5370320929241299,
+      "sha256": "9b34b6272ae0c4a377fc0f0432fd206059741bdc5ed3ea5e7eb27c274a4a839c"
+    },
+    "tiny_42": {
+      "config": {
+        "name": "tiny",
+        "depth": 3,
+        "tiny": true,
+        "seed": 42,
+        "stage": 3
+      },
+      "threshold": -0.25,
+      "dev": 0.5476008491090192,
+      "sha256": "21e34bb52dac0fad1babeac5fd35c7261cc2e9249236bd0520ac3dfba260cdc8"
+    },
+    "tiny_kd_42": {
+      "config": {
+        "name": "tiny_kd",
+        "depth": 3,
+        "tiny": true,
+        "kd": true,
+        "seed": 42,
+        "stage": 3
+      },
+      "threshold": -0.125,
+      "dev": 0.5604215110481978,
+      "sha256": "68c0302a6b27c90a2e89d0022b5cda4b98b2cf2ea93fca1280be75fd964c765f"
+    },
+    "joint_101": {
+      "config": {
+        "name": "joint",
+        "depth": 3,
+        "seed": 101,
+        "stage": 4
+      },
+      "threshold": -0.75,
+      "dev": 0.5318834515385735,
+      "sha256": "2d6fd1ceef0417e80484f887708ff763d252ac51819bfaa99bbe7f109d0d9f24"
+    },
+    "joint_202": {
+      "config": {
+        "name": "joint",
+        "depth": 3,
+        "seed": 202,
+        "stage": 4
+      },
+      "threshold": 0.125,
+      "dev": 0.5410270181232903,
+      "sha256": "30ce9e60ebf76606a4a58255dc8e4b2d8ecd989959df4ea529f7e95497349fc6"
+    },
+    "g2_101": {
+      "config": {
+        "name": "g2",
+        "depth": 3,
+        "frozen": true,
+        "seed": 101,
+        "stage": 4
+      },
+      "threshold": 0.125,
+      "dev": 0.5405844908918515,
+      "sha256": "f7a9c11cd7941283a08f4175d0442359feaf51e19f4d3cddf560af6f24f0bed0"
+    },
+    "g2_202": {
+      "config": {
+        "name": "g2",
+        "depth": 3,
+        "frozen": true,
+        "seed": 202,
+        "stage": 4
+      },
+      "threshold": -0.375,
+      "dev": 0.5425902212056287,
+      "sha256": "eb81629cc69be34d08739ec370ed5be356fa92a303f12a6917ff4daa0fa46c66"
+    },
+    "no_graph_101": {
+      "config": {
+        "name": "no_graph",
+        "depth": 0,
+        "seed": 101,
+        "stage": 4
+      },
+      "threshold": -0.875,
+      "dev": 0.53567195595954,
+      "sha256": "cf40338b68b063602f0e5b8a817d2eeea661807661b5636654aa044079f2b05a"
+    },
+    "no_graph_202": {
+      "config": {
+        "name": "no_graph",
+        "depth": 0,
+        "seed": 202,
+        "stage": 4
+      },
+      "threshold": -0.625,
+      "dev": 0.5358789327239454,
+      "sha256": "fd8eeb35861832a19608ff9702d0a07ca74941a97375f02780318b5bf36cedb7"
+    },
+    "tiny_101": {
+      "config": {
+        "name": "tiny",
+        "depth": 3,
+        "tiny": true,
+        "seed": 101,
+        "stage": 4
+      },
+      "threshold": -0.25,
+      "dev": 0.5280804542645557,
+      "sha256": "9368e1bbdee5b3f7ea6c04b9e2e86d04eafc8c3445fd7a871ad26d994a4749e2"
+    },
+    "tiny_202": {
+      "config": {
+        "name": "tiny",
+        "depth": 3,
+        "tiny": true,
+        "seed": 202,
+        "stage": 4
+      },
+      "threshold": 0.0,
+      "dev": 0.5313115985861089,
+      "sha256": "816a5b7c0c2335b41e6404efa5a4b89fa9ed408c94d8204e32a49e7d42360ee8"
+    },
+    "tiny_kd_101": {
+      "config": {
+        "name": "tiny_kd",
+        "depth": 3,
+        "tiny": true,
+        "kd": true,
+        "seed": 101,
+        "stage": 4
+      },
+      "threshold": 0.375,
+      "dev": 0.5597703415707744,
+      "sha256": "a81c9a723e08626833e5aaee7de51b8f19343b61e482dae8748a526b9e531dca"
+    },
+    "tiny_kd_202": {
+      "config": {
+        "name": "tiny_kd",
+        "depth": 3,
+        "tiny": true,
+        "kd": true,
+        "seed": 202,
+        "stage": 4
+      },
+      "threshold": -0.375,
+      "dev": 0.5472664843451193,
+      "sha256": "521901c49b81578312cddcca26f447eb619c0d89c784908e7df55e719f2b1f5c"
+    },
+    "depth2_42": {
+      "config": {
+        "name": "depth2",
+        "depth": 2,
+        "seed": 42,
+        "stage": 2
+      },
+      "threshold": 0.5,
+      "dev": 0.5501789881914786,
+      "sha256": "c33f8563fb386dcbe5ab4fbbf0f7bb2d39272b2bcb60adeb13c51148897d3616"
+    },
+    "unweighted_42": {
+      "config": {
+        "name": "unweighted",
+        "depth": 3,
+        "loss": "unweighted",
+        "seed": 42,
+        "stage": 5
+      },
+      "threshold": -0.375,
+      "dev": 0.5533542975940299,
+      "sha256": "3c6ddac16939855420dd53af99dccd09ead672d80bb8aed583af44483140d344"
+    }
+  }
+}

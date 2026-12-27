@@ -1,0 +1,12 @@
+{
+  "core.py": "ae5b7085de54a4ae0073f93d0725b3ba28584a013a84192bf7a5bfb134216010",
+  "train.py": "44700088a03df306708ef5d1cc30b571289927493d04829fd31e0d4e745a0c86",
+  "weights.json": "5b0ee540cf3d7c52d0f2f01111baf3a9c62a2ce762d43661e2e7aa8910c8be0a",
+  "night/worker.py": "81898af5bb373efcbb169ba8afb4ec1b934578dfbdcacfbcb1289c785a11f9e8",
+  "night/plan.py": "6969d8f4d2e335e5c9325e0e75b92745c8983d6242c9ddf9547fea394c1cc075",
+  "work/data/annotation.conf": "792812794f720bf4942b68cd00e22aa0a264255ad2eb78a747c4adc6770f0651",
+  "work/data/train/rus-train-rel.tsv": "1b234c4a23f1f58059a002bc8b45a67a40cb63169297aacceb586cf82e7ee90f",
+  "work/data/train/rus-train-ent.tsv": "f9ea42bc1df7c85910f1ec60128dd28931631275ca93fd5d3f1a40a8467e0919",
+  "work/data/dev/rus-dev-rel.tsv": "df5d92ca5cbe780e4516b03b73e76cb45c6cd151c6570cb5c213e497aa8af360",
+  "work/data/dev/rus-dev-ent.tsv": "b532c04b71c46f70eae334517062315c3c46e2c2c09b2195267c4e492a66a89e"
+}

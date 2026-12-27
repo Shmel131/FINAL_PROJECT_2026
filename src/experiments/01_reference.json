@@ -1,0 +1,5 @@
+[
+  {"name":"joint", "depth":3, "seeds":[42]},
+  {"name":"g2", "depth":3, "frozen":true, "seeds":[42]},
+  {"name":"no_graph", "depth":0, "seeds":[42]}
+]

@@ -1,0 +1,4 @@
+[
+  {"name":"tiny", "depth":3, "tiny":true, "seeds":[42]},
+  {"name":"tiny_kd", "depth":3, "tiny":true, "kd":true, "seeds":[42]}
+]

@@ -1,0 +1,33 @@
+{
+  "solo_docs_s": 22.89509301065641,
+  "dual_docs_s": 44.930569439281044,
+  "ratio": 1.9624541126942934,
+  "selected": 2,
+  "trials": [
+    {
+      "workers": 1,
+      "wall_s": 6.848793981000199,
+      "docs_per_s": 23.361777335377457,
+      "skipped": 0
+    },
+    {
+      "workers": 2,
+      "wall_s": 7.106227479000154,
+      "docs_per_s": 45.03092547285357,
+      "skipped": 0
+    },
+    {
+      "workers": 2,
+      "wall_s": 7.138043201000073,
+      "docs_per_s": 44.83021340570851,
+      "skipped": 0
+    },
+    {
+      "workers": 1,
+      "wall_s": 7.133809724999992,
+      "docs_per_s": 22.428408685935366,
+      "skipped": 0
+    }
+  ],
+  "manual": false
+}
